@@ -1,0 +1,45 @@
+body{
+  background: #e79090;
+}
+.card{
+  border: 1px solid #ebe8e8;
+  height: 300px;
+  width: 200px;
+  border-radius: 10px;
+  z-index: 100;
+  position: relative;
+}
+.card:hover{
+  box-shadow: 14px 10px #8d4d4d;
+  transform:translateX(-20px) ;
+}
+.image{
+  box-shadow: 5px 6px #aaa8a8;
+  height: 50px;
+  width: 50px;
+  border-radius: 50% ;
+}
+.imgHol{
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cardsHol{
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.text{
+  text-align: center;
+}
+div ul{
+  margin-top: 30px;
+  display: flex;
+  gap: 10px;
+  justify-content: start;
+  flex-direction: column;
+  list-style-type: none;
+}
